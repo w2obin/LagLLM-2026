@@ -1,0 +1,718 @@
+2025-12-24 13:31:02,215 - Experiment - INFO - epoch 0 train_loss:29.256376837541957
+2025-12-24 13:31:12,339 - Experiment - INFO - [Validation] epoch 0 val_loss:20.43887509432706
+2025-12-24 13:31:22,516 - Experiment - INFO - [Test][prediction] epoch 0 mae:[19.684370040893555] rmse:[31.043569564819336] mape:[0.18064074218273163]
+2025-12-24 13:31:22,516 - Experiment - INFO - [Scheduler] epoch 0 lr:0.001
+2025-12-24 13:31:55,226 - Experiment - INFO - epoch 1 train_loss:20.159975314568616
+2025-12-24 13:32:05,322 - Experiment - INFO - [Validation] epoch 1 val_loss:23.50407461686568
+2025-12-24 13:32:15,638 - Experiment - INFO - [Test][prediction] epoch 1 mae:[22.990304946899414] rmse:[33.24385070800781] mape:[0.28817078471183777]
+2025-12-24 13:32:15,638 - Experiment - INFO - [Scheduler] epoch 1 lr:0.001
+2025-12-24 13:32:48,290 - Experiment - INFO - epoch 2 train_loss:19.75965920179904
+2025-12-24 13:32:58,279 - Experiment - INFO - [Validation] epoch 2 val_loss:19.45311681574041
+2025-12-24 13:33:08,341 - Experiment - INFO - [Test][prediction] epoch 2 mae:[18.867876052856445] rmse:[29.587505340576172] mape:[0.15017779171466827]
+2025-12-24 13:33:08,341 - Experiment - INFO - [Scheduler] epoch 2 lr:0.001
+2025-12-24 13:33:40,415 - Experiment - INFO - epoch 3 train_loss:19.054688527912436
+2025-12-24 13:33:50,235 - Experiment - INFO - [Validation] epoch 3 val_loss:21.004732097278943
+2025-12-24 13:34:00,216 - Experiment - INFO - [Test][prediction] epoch 3 mae:[20.39735221862793] rmse:[30.917673110961914] mape:[0.15426389873027802]
+2025-12-24 13:34:00,216 - Experiment - INFO - [Scheduler] epoch 3 lr:0.001
+2025-12-24 13:34:31,983 - Experiment - INFO - epoch 4 train_loss:18.680672674121972
+2025-12-24 13:34:41,636 - Experiment - INFO - [Validation] epoch 4 val_loss:18.427957673506302
+2025-12-24 13:34:51,525 - Experiment - INFO - [Test][prediction] epoch 4 mae:[17.841508865356445] rmse:[28.265775680541992] mape:[0.13639742136001587]
+2025-12-24 13:34:51,525 - Experiment - INFO - [Scheduler] epoch 4 lr:0.001
+2025-12-24 13:35:22,843 - Experiment - INFO - epoch 5 train_loss:18.492559547195892
+2025-12-24 13:35:32,466 - Experiment - INFO - [Validation] epoch 5 val_loss:18.92231323935769
+2025-12-24 13:35:42,319 - Experiment - INFO - [Test][prediction] epoch 5 mae:[18.32993507385254] rmse:[28.287981033325195] mape:[0.16065089404582977]
+2025-12-24 13:35:42,319 - Experiment - INFO - [Scheduler] epoch 5 lr:0.001
+2025-12-24 13:36:13,424 - Experiment - INFO - epoch 6 train_loss:18.26636521116702
+2025-12-24 13:36:22,855 - Experiment - INFO - [Validation] epoch 6 val_loss:18.328764828768644
+2025-12-24 13:36:32,539 - Experiment - INFO - [Test][prediction] epoch 6 mae:[17.728172302246094] rmse:[28.11846160888672] mape:[0.13032014667987823]
+2025-12-24 13:36:32,539 - Experiment - INFO - [Scheduler] epoch 6 lr:0.001
+2025-12-24 13:37:03,345 - Experiment - INFO - epoch 7 train_loss:17.982277407617627
+2025-12-24 13:37:12,709 - Experiment - INFO - [Validation] epoch 7 val_loss:17.576663034612483
+2025-12-24 13:37:22,343 - Experiment - INFO - [Test][prediction] epoch 7 mae:[16.982023239135742] rmse:[27.131607055664062] mape:[0.12451546639204025]
+2025-12-24 13:37:22,343 - Experiment - INFO - [Scheduler] epoch 7 lr:0.001
+2025-12-24 13:37:52,885 - Experiment - INFO - epoch 8 train_loss:17.709479383365835
+2025-12-24 13:38:02,239 - Experiment - INFO - [Validation] epoch 8 val_loss:17.745357704162597
+2025-12-24 13:38:11,810 - Experiment - INFO - [Test][prediction] epoch 8 mae:[17.155698776245117] rmse:[27.179540634155273] mape:[0.12711042165756226]
+2025-12-24 13:38:11,810 - Experiment - INFO - [Scheduler] epoch 8 lr:0.001
+2025-12-24 13:38:42,102 - Experiment - INFO - epoch 9 train_loss:17.323838833563343
+2025-12-24 13:38:51,575 - Experiment - INFO - [Validation] epoch 9 val_loss:18.162387119640005
+2025-12-24 13:39:01,102 - Experiment - INFO - [Test][prediction] epoch 9 mae:[17.591915130615234] rmse:[27.441646575927734] mape:[0.11470505595207214]
+2025-12-24 13:39:01,102 - Experiment - INFO - [Scheduler] epoch 9 lr:0.001
+2025-12-24 13:39:31,564 - Experiment - INFO - epoch 10 train_loss:17.325224196839475
+2025-12-24 13:39:40,970 - Experiment - INFO - [Validation] epoch 10 val_loss:17.457915964993564
+2025-12-24 13:39:50,432 - Experiment - INFO - [Test][prediction] epoch 10 mae:[16.91645050048828] rmse:[26.611766815185547] mape:[0.12848804891109467]
+2025-12-24 13:39:50,432 - Experiment - INFO - [Scheduler] epoch 10 lr:0.001
+2025-12-24 13:40:20,632 - Experiment - INFO - epoch 11 train_loss:17.129906871361648
+2025-12-24 13:40:29,971 - Experiment - INFO - [Validation] epoch 11 val_loss:16.79283017245206
+2025-12-24 13:40:39,424 - Experiment - INFO - [Test][prediction] epoch 11 mae:[16.324432373046875] rmse:[26.110736846923828] mape:[0.11783118546009064]
+2025-12-24 13:40:39,424 - Experiment - INFO - [Scheduler] epoch 11 lr:0.001
+2025-12-24 13:41:09,606 - Experiment - INFO - epoch 12 train_loss:17.169835187717826
+2025-12-24 13:41:18,898 - Experiment - INFO - [Validation] epoch 12 val_loss:16.52800780209628
+2025-12-24 13:41:28,362 - Experiment - INFO - [Test][prediction] epoch 12 mae:[16.0092830657959] rmse:[25.709436416625977] mape:[0.10972569137811661]
+2025-12-24 13:41:28,362 - Experiment - INFO - [Scheduler] epoch 12 lr:0.001
+2025-12-24 13:41:57,900 - Experiment - INFO - epoch 13 train_loss:16.88964173322666
+2025-12-24 13:42:06,574 - Experiment - INFO - [Validation] epoch 13 val_loss:16.41736826463179
+2025-12-24 13:42:15,651 - Experiment - INFO - [Test][prediction] epoch 13 mae:[15.893521308898926] rmse:[25.566741943359375] mape:[0.10992784798145294]
+2025-12-24 13:42:15,651 - Experiment - INFO - [Scheduler] epoch 13 lr:0.001
+2025-12-24 13:42:44,459 - Experiment - INFO - epoch 14 train_loss:16.662038323408115
+2025-12-24 13:42:53,280 - Experiment - INFO - [Validation] epoch 14 val_loss:16.24380089152943
+2025-12-24 13:43:02,329 - Experiment - INFO - [Test][prediction] epoch 14 mae:[15.785603523254395] rmse:[25.278959274291992] mape:[0.10951071232557297]
+2025-12-24 13:43:02,329 - Experiment - INFO - [Scheduler] epoch 14 lr:0.001
+2025-12-24 13:43:31,105 - Experiment - INFO - epoch 15 train_loss:16.77477471128909
+2025-12-24 13:43:39,692 - Experiment - INFO - [Validation] epoch 15 val_loss:16.157965469360352
+2025-12-24 13:43:48,681 - Experiment - INFO - [Test][prediction] epoch 15 mae:[15.674905776977539] rmse:[25.168561935424805] mape:[0.10926491767168045]
+2025-12-24 13:43:48,682 - Experiment - INFO - [Scheduler] epoch 15 lr:0.001
+2025-12-24 13:44:17,846 - Experiment - INFO - epoch 16 train_loss:16.33469557048318
+2025-12-24 13:44:26,888 - Experiment - INFO - [Validation] epoch 16 val_loss:15.940872643210671
+2025-12-24 13:44:35,906 - Experiment - INFO - [Test][prediction] epoch 16 mae:[15.521044731140137] rmse:[25.025495529174805] mape:[0.10526858270168304]
+2025-12-24 13:44:35,906 - Experiment - INFO - [Scheduler] epoch 16 lr:0.001
+2025-12-24 13:45:04,988 - Experiment - INFO - epoch 17 train_loss:16.16480661723428
+2025-12-24 13:45:14,168 - Experiment - INFO - [Validation] epoch 17 val_loss:16.149823969060723
+2025-12-24 13:45:23,423 - Experiment - INFO - [Test][prediction] epoch 17 mae:[15.658373832702637] rmse:[25.026094436645508] mape:[0.1060030534863472]
+2025-12-24 13:45:23,423 - Experiment - INFO - [Scheduler] epoch 17 lr:0.001
+2025-12-24 13:45:52,581 - Experiment - INFO - epoch 18 train_loss:16.24111252630542
+2025-12-24 13:46:02,920 - Experiment - INFO - [Validation] epoch 18 val_loss:15.988671285455878
+2025-12-24 13:46:13,493 - Experiment - INFO - [Test][prediction] epoch 18 mae:[15.57711410522461] rmse:[24.965471267700195] mape:[0.11031151562929153]
+2025-12-24 13:46:13,493 - Experiment - INFO - [Scheduler] epoch 18 lr:0.001
+2025-12-24 13:46:46,550 - Experiment - INFO - epoch 19 train_loss:16.269719112419082
+2025-12-24 13:46:56,493 - Experiment - INFO - [Validation] epoch 19 val_loss:15.841222919117321
+2025-12-24 13:47:06,420 - Experiment - INFO - [Test][prediction] epoch 19 mae:[15.436837196350098] rmse:[24.787769317626953] mape:[0.11287901550531387]
+2025-12-24 13:47:06,420 - Experiment - INFO - [Scheduler] epoch 19 lr:0.001
+2025-12-24 13:47:40,457 - Experiment - INFO - epoch 20 train_loss:15.936582759468855
+2025-12-24 13:47:50,861 - Experiment - INFO - [Validation] epoch 20 val_loss:15.578816275163131
+2025-12-24 13:48:01,191 - Experiment - INFO - [Test][prediction] epoch 20 mae:[15.199604034423828] rmse:[24.510400772094727] mape:[0.10924124717712402]
+2025-12-24 13:48:01,191 - Experiment - INFO - [Scheduler] epoch 20 lr:0.001
+2025-12-24 13:48:35,460 - Experiment - INFO - epoch 21 train_loss:15.832785218061801
+2025-12-24 13:48:45,830 - Experiment - INFO - [Validation] epoch 21 val_loss:15.409987189553
+2025-12-24 13:48:55,970 - Experiment - INFO - [Test][prediction] epoch 21 mae:[15.038688659667969] rmse:[24.32784080505371] mape:[0.10297729820013046]
+2025-12-24 13:48:55,971 - Experiment - INFO - [Scheduler] epoch 21 lr:0.001
+2025-12-24 13:49:30,121 - Experiment - INFO - epoch 22 train_loss:15.794983526903712
+2025-12-24 13:49:40,341 - Experiment - INFO - [Validation] epoch 22 val_loss:15.687588622353294
+2025-12-24 13:49:50,570 - Experiment - INFO - [Test][prediction] epoch 22 mae:[15.270822525024414] rmse:[24.551050186157227] mape:[0.11284145712852478]
+2025-12-24 13:49:50,570 - Experiment - INFO - [Scheduler] epoch 22 lr:0.001
+2025-12-24 13:50:24,668 - Experiment - INFO - epoch 23 train_loss:15.564728074444982
+2025-12-24 13:50:35,366 - Experiment - INFO - [Validation] epoch 23 val_loss:15.49288513877175
+2025-12-24 13:50:45,672 - Experiment - INFO - [Test][prediction] epoch 23 mae:[15.075418472290039] rmse:[24.24570655822754] mape:[0.10348492115736008]
+2025-12-24 13:50:45,672 - Experiment - INFO - [Scheduler] epoch 23 lr:0.001
+2025-12-24 13:51:19,139 - Experiment - INFO - epoch 24 train_loss:15.4539908677518
+2025-12-24 13:51:29,514 - Experiment - INFO - [Validation] epoch 24 val_loss:15.54787992997603
+2025-12-24 13:51:39,514 - Experiment - INFO - [Test][prediction] epoch 24 mae:[15.18835735321045] rmse:[24.32933235168457] mape:[0.10835965722799301]
+2025-12-24 13:51:39,514 - Experiment - INFO - [Scheduler] epoch 24 lr:0.001
+2025-12-24 13:52:13,071 - Experiment - INFO - epoch 25 train_loss:15.505237933404432
+2025-12-24 13:52:23,025 - Experiment - INFO - [Validation] epoch 25 val_loss:15.345550034262917
+2025-12-24 13:52:32,677 - Experiment - INFO - [Test][prediction] epoch 25 mae:[14.951128959655762] rmse:[24.2242374420166] mape:[0.11055091768503189]
+2025-12-24 13:52:32,678 - Experiment - INFO - [Scheduler] epoch 25 lr:0.001
+2025-12-24 13:53:05,356 - Experiment - INFO - epoch 26 train_loss:15.405409241864781
+2025-12-24 13:53:15,041 - Experiment - INFO - [Validation] epoch 26 val_loss:15.228425286032937
+2025-12-24 13:53:24,440 - Experiment - INFO - [Test][prediction] epoch 26 mae:[14.884933471679688] rmse:[24.101970672607422] mape:[0.11451548337936401]
+2025-12-24 13:53:24,441 - Experiment - INFO - [Scheduler] epoch 26 lr:0.001
+2025-12-24 13:53:56,387 - Experiment - INFO - epoch 27 train_loss:15.228259737620096
+2025-12-24 13:54:05,982 - Experiment - INFO - [Validation] epoch 27 val_loss:15.871622987227006
+2025-12-24 13:54:15,450 - Experiment - INFO - [Test][prediction] epoch 27 mae:[15.535955429077148] rmse:[24.591012954711914] mape:[0.145968958735466]
+2025-12-24 13:54:15,450 - Experiment - INFO - [Scheduler] epoch 27 lr:0.001
+2025-12-24 13:54:47,216 - Experiment - INFO - epoch 28 train_loss:15.286809253121564
+2025-12-24 13:54:56,387 - Experiment - INFO - [Validation] epoch 28 val_loss:15.250699355385521
+2025-12-24 13:55:06,186 - Experiment - INFO - [Test][prediction] epoch 28 mae:[14.926102638244629] rmse:[24.14799690246582] mape:[0.12368965148925781]
+2025-12-24 13:55:06,186 - Experiment - INFO - [Scheduler] epoch 28 lr:0.001
+2025-12-24 13:55:37,783 - Experiment - INFO - epoch 29 train_loss:15.324896995178953
+2025-12-24 13:55:47,134 - Experiment - INFO - [Validation] epoch 29 val_loss:15.189029416170987
+2025-12-24 13:55:56,615 - Experiment - INFO - [Test][prediction] epoch 29 mae:[14.818349838256836] rmse:[23.912294387817383] mape:[0.10119403153657913]
+2025-12-24 13:55:56,615 - Experiment - INFO - [Scheduler] epoch 29 lr:0.001
+2025-12-24 13:56:27,775 - Experiment - INFO - epoch 30 train_loss:15.031755036222721
+2025-12-24 13:56:36,747 - Experiment - INFO - [Validation] epoch 30 val_loss:15.470717031305487
+2025-12-24 13:56:45,883 - Experiment - INFO - [Test][prediction] epoch 30 mae:[15.182998657226562] rmse:[24.203462600708008] mape:[0.13238011300563812]
+2025-12-24 13:56:45,883 - Experiment - INFO - [Scheduler] epoch 30 lr:0.001
+2025-12-24 13:57:16,714 - Experiment - INFO - epoch 31 train_loss:15.003277190431149
+2025-12-24 13:57:25,956 - Experiment - INFO - [Validation] epoch 31 val_loss:14.86457828174938
+2025-12-24 13:57:34,984 - Experiment - INFO - [Test][prediction] epoch 31 mae:[14.557921409606934] rmse:[23.718368530273438] mape:[0.10325458645820618]
+2025-12-24 13:57:34,984 - Experiment - INFO - [Scheduler] epoch 31 lr:0.001
+2025-12-24 13:58:05,618 - Experiment - INFO - epoch 32 train_loss:14.872071871500529
+2025-12-24 13:58:15,249 - Experiment - INFO - [Validation] epoch 32 val_loss:14.847226732427425
+2025-12-24 13:58:24,706 - Experiment - INFO - [Test][prediction] epoch 32 mae:[14.540493965148926] rmse:[23.742902755737305] mape:[0.10856769979000092]
+2025-12-24 13:58:24,707 - Experiment - INFO - [Scheduler] epoch 32 lr:0.001
+2025-12-24 13:58:56,563 - Experiment - INFO - epoch 33 train_loss:14.806966461821231
+2025-12-24 13:59:06,258 - Experiment - INFO - [Validation] epoch 33 val_loss:15.254424199191007
+2025-12-24 13:59:15,658 - Experiment - INFO - [Test][prediction] epoch 33 mae:[14.935758590698242] rmse:[24.061342239379883] mape:[0.10620009899139404]
+2025-12-24 13:59:15,658 - Experiment - INFO - [Scheduler] epoch 33 lr:0.001
+2025-12-24 13:59:45,759 - Experiment - INFO - epoch 34 train_loss:14.919093371865278
+2025-12-24 13:59:54,902 - Experiment - INFO - [Validation] epoch 34 val_loss:15.064681538668546
+2025-12-24 14:00:03,954 - Experiment - INFO - [Test][prediction] epoch 34 mae:[14.698209762573242] rmse:[23.93016242980957] mape:[0.10651861131191254]
+2025-12-24 14:00:03,954 - Experiment - INFO - [Scheduler] epoch 34 lr:0.001
+2025-12-24 14:00:34,551 - Experiment - INFO - epoch 35 train_loss:14.761453405825678
+2025-12-24 14:00:43,941 - Experiment - INFO - [Validation] epoch 35 val_loss:14.678710122541947
+2025-12-24 14:00:52,963 - Experiment - INFO - [Test][prediction] epoch 35 mae:[14.320821762084961] rmse:[23.620473861694336] mape:[0.1036720797419548]
+2025-12-24 14:00:52,963 - Experiment - INFO - [Scheduler] epoch 35 lr:0.001
+2025-12-24 14:01:23,534 - Experiment - INFO - epoch 36 train_loss:14.752991756279311
+2025-12-24 14:01:32,795 - Experiment - INFO - [Validation] epoch 36 val_loss:14.626525046608664
+2025-12-24 14:01:41,610 - Experiment - INFO - [Test][prediction] epoch 36 mae:[14.291943550109863] rmse:[23.59294319152832] mape:[0.10100337862968445]
+2025-12-24 14:01:41,610 - Experiment - INFO - [Scheduler] epoch 36 lr:0.001
+2025-12-24 14:02:12,021 - Experiment - INFO - epoch 37 train_loss:14.691651133006204
+2025-12-24 14:02:21,035 - Experiment - INFO - [Validation] epoch 37 val_loss:14.820067544416947
+2025-12-24 14:02:30,039 - Experiment - INFO - [Test][prediction] epoch 37 mae:[14.474699974060059] rmse:[23.7095890045166] mape:[0.09984517842531204]
+2025-12-24 14:02:30,040 - Experiment - INFO - [Scheduler] epoch 37 lr:0.001
+2025-12-24 14:03:00,177 - Experiment - INFO - epoch 38 train_loss:14.63518206088129
+2025-12-24 14:03:09,268 - Experiment - INFO - [Validation] epoch 38 val_loss:14.768064828352495
+2025-12-24 14:03:18,094 - Experiment - INFO - [Test][prediction] epoch 38 mae:[14.450242042541504] rmse:[23.62312126159668] mape:[0.10033125430345535]
+2025-12-24 14:03:18,094 - Experiment - INFO - [Scheduler] epoch 38 lr:0.001
+2025-12-24 14:03:47,859 - Experiment - INFO - epoch 39 train_loss:14.528147183492512
+2025-12-24 14:03:57,052 - Experiment - INFO - [Validation] epoch 39 val_loss:14.739029641584917
+2025-12-24 14:04:05,875 - Experiment - INFO - [Test][prediction] epoch 39 mae:[14.45622444152832] rmse:[23.617937088012695] mape:[0.1052505224943161]
+2025-12-24 14:04:05,875 - Experiment - INFO - [Scheduler] epoch 39 lr:0.001
+2025-12-24 14:04:35,940 - Experiment - INFO - epoch 40 train_loss:14.456475292137283
+2025-12-24 14:04:44,956 - Experiment - INFO - [Validation] epoch 40 val_loss:14.549415467002175
+2025-12-24 14:04:53,765 - Experiment - INFO - [Test][prediction] epoch 40 mae:[14.22341537475586] rmse:[23.47504425048828] mape:[0.10028582811355591]
+2025-12-24 14:04:53,765 - Experiment - INFO - [Scheduler] epoch 40 lr:0.001
+2025-12-24 14:05:24,547 - Experiment - INFO - epoch 41 train_loss:14.485794895423387
+2025-12-24 14:05:33,938 - Experiment - INFO - [Validation] epoch 41 val_loss:14.8302527514371
+2025-12-24 14:05:42,893 - Experiment - INFO - [Test][prediction] epoch 41 mae:[14.513416290283203] rmse:[23.626853942871094] mape:[0.10194014757871628]
+2025-12-24 14:05:42,893 - Experiment - INFO - [Scheduler] epoch 41 lr:0.001
+2025-12-24 14:06:12,683 - Experiment - INFO - epoch 42 train_loss:14.409889757990124
+2025-12-24 14:06:21,740 - Experiment - INFO - [Validation] epoch 42 val_loss:14.454618193886496
+2025-12-24 14:06:30,476 - Experiment - INFO - [Test][prediction] epoch 42 mae:[14.124446868896484] rmse:[23.52287483215332] mape:[0.10638988763093948]
+2025-12-24 14:06:30,476 - Experiment - INFO - [Scheduler] epoch 42 lr:0.001
+2025-12-24 14:07:00,922 - Experiment - INFO - epoch 43 train_loss:14.308465843429108
+2025-12-24 14:07:10,102 - Experiment - INFO - [Validation] epoch 43 val_loss:14.755125288529829
+2025-12-24 14:07:18,923 - Experiment - INFO - [Test][prediction] epoch 43 mae:[14.453258514404297] rmse:[23.553354263305664] mape:[0.11604039371013641]
+2025-12-24 14:07:18,923 - Experiment - INFO - [Scheduler] epoch 43 lr:0.001
+2025-12-24 14:07:48,233 - Experiment - INFO - epoch 44 train_loss:14.30615545032981
+2025-12-24 14:07:57,296 - Experiment - INFO - [Validation] epoch 44 val_loss:14.393951242620295
+2025-12-24 14:08:06,426 - Experiment - INFO - [Test][prediction] epoch 44 mae:[14.043792724609375] rmse:[23.438770294189453] mape:[0.09710921347141266]
+2025-12-24 14:08:06,426 - Experiment - INFO - [Scheduler] epoch 44 lr:0.001
+2025-12-24 14:08:35,969 - Experiment - INFO - epoch 45 train_loss:14.353988915860295
+2025-12-24 14:08:44,877 - Experiment - INFO - [Validation] epoch 45 val_loss:14.317789927395907
+2025-12-24 14:08:53,646 - Experiment - INFO - [Test][prediction] epoch 45 mae:[14.039469718933105] rmse:[23.350557327270508] mape:[0.0987398773431778]
+2025-12-24 14:08:53,646 - Experiment - INFO - [Scheduler] epoch 45 lr:0.001
+2025-12-24 14:09:23,464 - Experiment - INFO - epoch 46 train_loss:14.282055500738634
+2025-12-24 14:09:32,606 - Experiment - INFO - [Validation] epoch 46 val_loss:14.381232053583318
+2025-12-24 14:09:41,352 - Experiment - INFO - [Test][prediction] epoch 46 mae:[14.05686092376709] rmse:[23.331748962402344] mape:[0.09651119261980057]
+2025-12-24 14:09:41,352 - Experiment - INFO - [Scheduler] epoch 46 lr:0.001
+2025-12-24 14:10:10,667 - Experiment - INFO - epoch 47 train_loss:14.127367248078306
+2025-12-24 14:10:19,654 - Experiment - INFO - [Validation] epoch 47 val_loss:14.392015231739391
+2025-12-24 14:10:28,318 - Experiment - INFO - [Test][prediction] epoch 47 mae:[14.07943058013916] rmse:[23.312002182006836] mape:[0.09885863214731216]
+2025-12-24 14:10:28,318 - Experiment - INFO - [Scheduler] epoch 47 lr:0.001
+2025-12-24 14:10:57,612 - Experiment - INFO - epoch 48 train_loss:14.114503986107374
+2025-12-24 14:11:06,662 - Experiment - INFO - [Validation] epoch 48 val_loss:14.289558358625932
+2025-12-24 14:11:15,435 - Experiment - INFO - [Test][prediction] epoch 48 mae:[13.997398376464844] rmse:[23.22318458557129] mape:[0.10144789516925812]
+2025-12-24 14:11:15,435 - Experiment - INFO - [Scheduler] epoch 48 lr:0.001
+2025-12-24 14:11:44,564 - Experiment - INFO - epoch 49 train_loss:14.115954964460727
+2025-12-24 14:11:53,229 - Experiment - INFO - [Validation] epoch 49 val_loss:14.236788420243697
+2025-12-24 14:12:02,006 - Experiment - INFO - [Test][prediction] epoch 49 mae:[13.931120872497559] rmse:[23.236953735351562] mape:[0.09846799820661545]
+2025-12-24 14:12:02,006 - Experiment - INFO - [Scheduler] epoch 49 lr:0.001
+2025-12-24 14:12:31,114 - Experiment - INFO - epoch 50 train_loss:14.160003519343759
+2025-12-24 14:12:39,745 - Experiment - INFO - [Validation] epoch 50 val_loss:14.289507189663974
+2025-12-24 14:12:48,455 - Experiment - INFO - [Test][prediction] epoch 50 mae:[13.954559326171875] rmse:[23.222854614257812] mape:[0.09814655780792236]
+2025-12-24 14:12:48,455 - Experiment - INFO - [Scheduler] epoch 50 lr:0.001
+2025-12-24 14:13:17,423 - Experiment - INFO - epoch 51 train_loss:14.013551632087388
+2025-12-24 14:13:26,054 - Experiment - INFO - [Validation] epoch 51 val_loss:14.667564340071245
+2025-12-24 14:13:34,892 - Experiment - INFO - [Test][prediction] epoch 51 mae:[14.402692794799805] rmse:[23.555477142333984] mape:[0.11479739099740982]
+2025-12-24 14:13:34,892 - Experiment - INFO - [Scheduler] epoch 51 lr:0.001
+2025-12-24 14:14:03,923 - Experiment - INFO - epoch 52 train_loss:14.08860026148265
+2025-12-24 14:14:12,381 - Experiment - INFO - [Validation] epoch 52 val_loss:14.339877856861461
+2025-12-24 14:14:21,159 - Experiment - INFO - [Test][prediction] epoch 52 mae:[14.091071128845215] rmse:[23.2659854888916] mape:[0.11111567914485931]
+2025-12-24 14:14:21,159 - Experiment - INFO - [Scheduler] epoch 52 lr:0.001
+2025-12-24 14:14:50,264 - Experiment - INFO - epoch 53 train_loss:13.940172578046422
+2025-12-24 14:14:58,696 - Experiment - INFO - [Validation] epoch 53 val_loss:14.131744280728427
+2025-12-24 14:15:07,558 - Experiment - INFO - [Test][prediction] epoch 53 mae:[13.822630882263184] rmse:[23.212310791015625] mape:[0.09497874975204468]
+2025-12-24 14:15:07,558 - Experiment - INFO - [Scheduler] epoch 53 lr:0.001
+2025-12-24 14:15:36,653 - Experiment - INFO - epoch 54 train_loss:13.90524981835645
+2025-12-24 14:15:45,517 - Experiment - INFO - [Validation] epoch 54 val_loss:14.580226603421298
+2025-12-24 14:15:54,215 - Experiment - INFO - [Test][prediction] epoch 54 mae:[14.28237247467041] rmse:[23.405790328979492] mape:[0.10617134720087051]
+2025-12-24 14:15:54,215 - Experiment - INFO - [Scheduler] epoch 54 lr:0.001
+2025-12-24 14:16:23,213 - Experiment - INFO - epoch 55 train_loss:13.952201078038016
+2025-12-24 14:16:32,103 - Experiment - INFO - [Validation] epoch 55 val_loss:14.275509799610484
+2025-12-24 14:16:40,897 - Experiment - INFO - [Test][prediction] epoch 55 mae:[13.96338176727295] rmse:[23.322444915771484] mape:[0.09710539132356644]
+2025-12-24 14:16:40,897 - Experiment - INFO - [Scheduler] epoch 55 lr:0.001
+2025-12-24 14:17:09,473 - Experiment - INFO - epoch 56 train_loss:13.951742960307412
+2025-12-24 14:17:17,979 - Experiment - INFO - [Validation] epoch 56 val_loss:14.16632085279985
+2025-12-24 14:17:26,583 - Experiment - INFO - [Test][prediction] epoch 56 mae:[13.895234107971191] rmse:[23.23103141784668] mape:[0.10164764523506165]
+2025-12-24 14:17:26,583 - Experiment - INFO - [Scheduler] epoch 56 lr:0.001
+2025-12-24 14:17:55,736 - Experiment - INFO - epoch 57 train_loss:13.837095483334478
+2025-12-24 14:18:04,542 - Experiment - INFO - [Validation] epoch 57 val_loss:13.994912286238236
+2025-12-24 14:18:13,385 - Experiment - INFO - [Test][prediction] epoch 57 mae:[13.700628280639648] rmse:[23.133201599121094] mape:[0.09265432506799698]
+2025-12-24 14:18:13,385 - Experiment - INFO - [Scheduler] epoch 57 lr:0.001
+2025-12-24 14:18:43,330 - Experiment - INFO - epoch 58 train_loss:13.859889938445862
+2025-12-24 14:18:51,762 - Experiment - INFO - [Validation] epoch 58 val_loss:14.213307450034401
+2025-12-24 14:19:00,288 - Experiment - INFO - [Test][prediction] epoch 58 mae:[13.871826171875] rmse:[23.332199096679688] mape:[0.09602084755897522]
+2025-12-24 14:19:00,288 - Experiment - INFO - [Scheduler] epoch 58 lr:0.001
+2025-12-24 14:19:29,057 - Experiment - INFO - epoch 59 train_loss:13.721868634937765
+2025-12-24 14:19:37,568 - Experiment - INFO - [Validation] epoch 59 val_loss:14.089370085976341
+2025-12-24 14:19:46,223 - Experiment - INFO - [Test][prediction] epoch 59 mae:[13.786592483520508] rmse:[23.142759323120117] mape:[0.0931982696056366]
+2025-12-24 14:19:46,223 - Experiment - INFO - [Scheduler] epoch 59 lr:0.001
+2025-12-24 14:20:14,608 - Experiment - INFO - epoch 60 train_loss:13.83397606033051
+2025-12-24 14:20:23,203 - Experiment - INFO - [Validation] epoch 60 val_loss:14.005865877324885
+2025-12-24 14:20:31,953 - Experiment - INFO - [Test][prediction] epoch 60 mae:[13.749478340148926] rmse:[23.14498519897461] mape:[0.09603313356637955]
+2025-12-24 14:20:31,953 - Experiment - INFO - [Scheduler] epoch 60 lr:0.001
+2025-12-24 14:21:00,844 - Experiment - INFO - epoch 61 train_loss:13.818662746223861
+2025-12-24 14:21:09,439 - Experiment - INFO - [Validation] epoch 61 val_loss:14.12794922915372
+2025-12-24 14:21:18,323 - Experiment - INFO - [Test][prediction] epoch 61 mae:[13.841736793518066] rmse:[23.158899307250977] mape:[0.09580830484628677]
+2025-12-24 14:21:18,323 - Experiment - INFO - [Scheduler] epoch 61 lr:0.001
+2025-12-24 14:21:47,129 - Experiment - INFO - epoch 62 train_loss:13.730869481663504
+2025-12-24 14:21:55,652 - Experiment - INFO - [Validation] epoch 62 val_loss:14.109571439569647
+2025-12-24 14:22:04,251 - Experiment - INFO - [Test][prediction] epoch 62 mae:[13.799171447753906] rmse:[23.225656509399414] mape:[0.09615247696638107]
+2025-12-24 14:22:04,252 - Experiment - INFO - [Scheduler] epoch 62 lr:0.001
+2025-12-24 14:22:33,184 - Experiment - INFO - epoch 63 train_loss:13.646804575434702
+2025-12-24 14:22:41,767 - Experiment - INFO - [Validation] epoch 63 val_loss:14.06707042347301
+2025-12-24 14:22:50,248 - Experiment - INFO - [Test][prediction] epoch 63 mae:[13.761817932128906] rmse:[23.10371971130371] mape:[0.09755852818489075]
+2025-12-24 14:22:50,248 - Experiment - INFO - [Scheduler] epoch 63 lr:0.001
+2025-12-24 14:23:18,862 - Experiment - INFO - epoch 64 train_loss:13.753662720411837
+2025-12-24 14:23:27,572 - Experiment - INFO - [Validation] epoch 64 val_loss:14.274044886502352
+2025-12-24 14:23:36,206 - Experiment - INFO - [Test][prediction] epoch 64 mae:[13.978656768798828] rmse:[23.48629379272461] mape:[0.09631866216659546]
+2025-12-24 14:23:36,206 - Experiment - INFO - [Scheduler] epoch 64 lr:0.001
+2025-12-24 14:24:05,131 - Experiment - INFO - epoch 65 train_loss:13.644683780784378
+2025-12-24 14:24:13,831 - Experiment - INFO - [Validation] epoch 65 val_loss:14.042002695257013
+2025-12-24 14:24:22,471 - Experiment - INFO - [Test][prediction] epoch 65 mae:[13.775718688964844] rmse:[23.178255081176758] mape:[0.09378604590892792]
+2025-12-24 14:24:22,471 - Experiment - INFO - [Scheduler] epoch 65 lr:0.001
+2025-12-24 14:24:51,235 - Experiment - INFO - epoch 66 train_loss:13.737065435169699
+2025-12-24 14:24:59,699 - Experiment - INFO - [Validation] epoch 66 val_loss:14.067679266496139
+2025-12-24 14:25:08,226 - Experiment - INFO - [Test][prediction] epoch 66 mae:[13.785709381103516] rmse:[23.070524215698242] mape:[0.09692051261663437]
+2025-12-24 14:25:08,226 - Experiment - INFO - [Scheduler] epoch 66 lr:0.001
+2025-12-24 14:25:37,236 - Experiment - INFO - epoch 67 train_loss:13.655071315651169
+2025-12-24 14:25:45,919 - Experiment - INFO - [Validation] epoch 67 val_loss:14.06380036093972
+2025-12-24 14:25:54,524 - Experiment - INFO - [Test][prediction] epoch 67 mae:[13.743497848510742] rmse:[23.094879150390625] mape:[0.09910976141691208]
+2025-12-24 14:25:54,524 - Experiment - INFO - [Scheduler] epoch 67 lr:0.001
+2025-12-24 14:26:23,348 - Experiment - INFO - epoch 68 train_loss:13.630771539882272
+2025-12-24 14:26:32,175 - Experiment - INFO - [Validation] epoch 68 val_loss:14.051862369884144
+2025-12-24 14:26:40,801 - Experiment - INFO - [Test][prediction] epoch 68 mae:[13.739655494689941] rmse:[23.12618637084961] mape:[0.10571175068616867]
+2025-12-24 14:26:40,802 - Experiment - INFO - [Scheduler] epoch 68 lr:0.0001
+2025-12-24 14:27:09,633 - Experiment - INFO - epoch 69 train_loss:13.205342715371868
+2025-12-24 14:27:18,224 - Experiment - INFO - [Validation] epoch 69 val_loss:13.610771491310814
+2025-12-24 14:27:26,878 - Experiment - INFO - [Test][prediction] epoch 69 mae:[13.34139347076416] rmse:[22.953195571899414] mape:[0.0890105813741684]
+2025-12-24 14:27:26,878 - Experiment - INFO - [Scheduler] epoch 69 lr:0.0001
+2025-12-24 14:27:55,373 - Experiment - INFO - epoch 70 train_loss:13.108209615695976
+2025-12-24 14:28:04,091 - Experiment - INFO - [Validation] epoch 70 val_loss:13.58529791398482
+2025-12-24 14:28:12,833 - Experiment - INFO - [Test][prediction] epoch 70 mae:[13.31305980682373] rmse:[22.914392471313477] mape:[0.08888036757707596]
+2025-12-24 14:28:12,833 - Experiment - INFO - [Scheduler] epoch 70 lr:0.0001
+2025-12-24 14:28:41,737 - Experiment - INFO - epoch 71 train_loss:13.083885461270452
+2025-12-24 14:28:50,428 - Experiment - INFO - [Validation] epoch 71 val_loss:13.609027775851162
+2025-12-24 14:28:59,024 - Experiment - INFO - [Test][prediction] epoch 71 mae:[13.317222595214844] rmse:[22.94601821899414] mape:[0.08865715563297272]
+2025-12-24 14:28:59,024 - Experiment - INFO - [Scheduler] epoch 71 lr:0.0001
+2025-12-24 14:29:27,880 - Experiment - INFO - epoch 72 train_loss:13.067560812670314
+2025-12-24 14:29:36,880 - Experiment - INFO - [Validation] epoch 72 val_loss:13.5742375460538
+2025-12-24 14:29:45,643 - Experiment - INFO - [Test][prediction] epoch 72 mae:[13.304582595825195] rmse:[22.94749641418457] mape:[0.08896998316049576]
+2025-12-24 14:29:45,643 - Experiment - INFO - [Scheduler] epoch 72 lr:0.0001
+2025-12-24 14:30:14,627 - Experiment - INFO - epoch 73 train_loss:13.056630608564365
+2025-12-24 14:30:23,249 - Experiment - INFO - [Validation] epoch 73 val_loss:13.570545300570402
+2025-12-24 14:30:32,027 - Experiment - INFO - [Test][prediction] epoch 73 mae:[13.305062294006348] rmse:[22.932376861572266] mape:[0.08874864131212234]
+2025-12-24 14:30:32,027 - Experiment - INFO - [Scheduler] epoch 73 lr:0.0001
+2025-12-24 14:31:01,008 - Experiment - INFO - epoch 74 train_loss:13.046517720479452
+2025-12-24 14:31:09,790 - Experiment - INFO - [Validation] epoch 74 val_loss:13.558588322726163
+2025-12-24 14:31:18,477 - Experiment - INFO - [Test][prediction] epoch 74 mae:[13.295796394348145] rmse:[22.93328285217285] mape:[0.088873490691185]
+2025-12-24 14:31:18,477 - Experiment - INFO - [Scheduler] epoch 74 lr:0.0001
+2025-12-24 14:31:47,545 - Experiment - INFO - epoch 75 train_loss:13.038992459188679
+2025-12-24 14:31:56,277 - Experiment - INFO - [Validation] epoch 75 val_loss:13.57110933824019
+2025-12-24 14:32:05,037 - Experiment - INFO - [Test][prediction] epoch 75 mae:[13.302022933959961] rmse:[22.947282791137695] mape:[0.08885470032691956]
+2025-12-24 14:32:05,037 - Experiment - INFO - [Scheduler] epoch 75 lr:0.0001
+2025-12-24 14:32:34,056 - Experiment - INFO - epoch 76 train_loss:13.034408038247845
+2025-12-24 14:32:42,858 - Experiment - INFO - [Validation] epoch 76 val_loss:13.562313998829234
+2025-12-24 14:32:51,554 - Experiment - INFO - [Test][prediction] epoch 76 mae:[13.295815467834473] rmse:[22.941240310668945] mape:[0.08912155777215958]
+2025-12-24 14:32:51,554 - Experiment - INFO - [Scheduler] epoch 76 lr:0.0001
+2025-12-24 14:33:20,525 - Experiment - INFO - epoch 77 train_loss:13.025008195888496
+2025-12-24 14:33:29,219 - Experiment - INFO - [Validation] epoch 77 val_loss:13.545686409690163
+2025-12-24 14:33:37,956 - Experiment - INFO - [Test][prediction] epoch 77 mae:[13.270617485046387] rmse:[22.92940330505371] mape:[0.0883459597826004]
+2025-12-24 14:33:37,957 - Experiment - INFO - [Scheduler] epoch 77 lr:0.0001
+2025-12-24 14:34:07,372 - Experiment - INFO - epoch 78 train_loss:13.018224076596562
+2025-12-24 14:34:16,092 - Experiment - INFO - [Validation] epoch 78 val_loss:13.542378165505149
+2025-12-24 14:34:24,945 - Experiment - INFO - [Test][prediction] epoch 78 mae:[13.268046379089355] rmse:[22.92348289489746] mape:[0.0888262391090393]
+2025-12-24 14:34:24,945 - Experiment - INFO - [Scheduler] epoch 78 lr:0.0001
+2025-12-24 14:34:53,940 - Experiment - INFO - epoch 79 train_loss:13.013765163764269
+2025-12-24 14:35:02,826 - Experiment - INFO - [Validation] epoch 79 val_loss:13.55928341258656
+2025-12-24 14:35:11,666 - Experiment - INFO - [Test][prediction] epoch 79 mae:[13.281513214111328] rmse:[22.935073852539062] mape:[0.08842971920967102]
+2025-12-24 14:35:11,667 - Experiment - INFO - [Scheduler] epoch 79 lr:0.0001
+2025-12-24 14:35:40,830 - Experiment - INFO - epoch 80 train_loss:13.008225046945903
+2025-12-24 14:35:49,777 - Experiment - INFO - [Validation] epoch 80 val_loss:13.55380928733132
+2025-12-24 14:35:58,487 - Experiment - INFO - [Test][prediction] epoch 80 mae:[13.275444030761719] rmse:[22.936325073242188] mape:[0.08833041042089462]
+2025-12-24 14:35:58,487 - Experiment - INFO - [Scheduler] epoch 80 lr:0.0001
+2025-12-24 14:36:27,636 - Experiment - INFO - epoch 81 train_loss:13.002288869754997
+2025-12-24 14:36:36,556 - Experiment - INFO - [Validation] epoch 81 val_loss:13.58784587166526
+2025-12-24 14:36:45,270 - Experiment - INFO - [Test][prediction] epoch 81 mae:[13.311518669128418] rmse:[23.002382278442383] mape:[0.08865358680486679]
+2025-12-24 14:36:45,270 - Experiment - INFO - [Scheduler] epoch 81 lr:0.0001
+2025-12-24 14:37:14,445 - Experiment - INFO - epoch 82 train_loss:12.999355201949616
+2025-12-24 14:37:23,437 - Experiment - INFO - [Validation] epoch 82 val_loss:13.555059623718261
+2025-12-24 14:37:32,337 - Experiment - INFO - [Test][prediction] epoch 82 mae:[13.292521476745605] rmse:[22.9686279296875] mape:[0.08877436816692352]
+2025-12-24 14:37:32,337 - Experiment - INFO - [Scheduler] epoch 82 lr:0.0001
+2025-12-24 14:38:01,581 - Experiment - INFO - epoch 83 train_loss:12.993592359348686
+2025-12-24 14:38:10,308 - Experiment - INFO - [Validation] epoch 83 val_loss:13.565965288335628
+2025-12-24 14:38:19,044 - Experiment - INFO - [Test][prediction] epoch 83 mae:[13.291718482971191] rmse:[22.975980758666992] mape:[0.08847026526927948]
+2025-12-24 14:38:19,044 - Experiment - INFO - [Scheduler] epoch 83 lr:0.0001
+2025-12-24 14:38:48,344 - Experiment - INFO - epoch 84 train_loss:12.987803967413074
+2025-12-24 14:38:57,160 - Experiment - INFO - [Validation] epoch 84 val_loss:13.538740834322843
+2025-12-24 14:39:05,864 - Experiment - INFO - [Test][prediction] epoch 84 mae:[13.256722450256348] rmse:[22.92983627319336] mape:[0.08837684243917465]
+2025-12-24 14:39:05,864 - Experiment - INFO - [Scheduler] epoch 84 lr:0.0001
+2025-12-24 14:39:34,911 - Experiment - INFO - epoch 85 train_loss:12.984797706147154
+2025-12-24 14:39:43,895 - Experiment - INFO - [Validation] epoch 85 val_loss:13.538799424604935
+2025-12-24 14:39:52,852 - Experiment - INFO - [Test][prediction] epoch 85 mae:[13.266308784484863] rmse:[22.95746612548828] mape:[0.08832790702581406]
+2025-12-24 14:39:52,852 - Experiment - INFO - [Scheduler] epoch 85 lr:0.0001
+2025-12-24 14:40:22,153 - Experiment - INFO - epoch 86 train_loss:12.977337911457358
+2025-12-24 14:40:31,061 - Experiment - INFO - [Validation] epoch 86 val_loss:13.527279749783602
+2025-12-24 14:40:39,872 - Experiment - INFO - [Test][prediction] epoch 86 mae:[13.259610176086426] rmse:[22.93156623840332] mape:[0.08857931196689606]
+2025-12-24 14:40:39,872 - Experiment - INFO - [Scheduler] epoch 86 lr:0.0001
+2025-12-24 14:41:09,575 - Experiment - INFO - epoch 87 train_loss:12.972702551744655
+2025-12-24 14:41:18,385 - Experiment - INFO - [Validation] epoch 87 val_loss:13.53690202886408
+2025-12-24 14:41:27,122 - Experiment - INFO - [Test][prediction] epoch 87 mae:[13.266207695007324] rmse:[22.951335906982422] mape:[0.08853650838136673]
+2025-12-24 14:41:27,123 - Experiment - INFO - [Scheduler] epoch 87 lr:0.0001
+2025-12-24 14:41:56,750 - Experiment - INFO - epoch 88 train_loss:12.971249449038934
+2025-12-24 14:42:05,797 - Experiment - INFO - [Validation] epoch 88 val_loss:13.539757815274326
+2025-12-24 14:42:14,658 - Experiment - INFO - [Test][prediction] epoch 88 mae:[13.277578353881836] rmse:[22.9612979888916] mape:[0.08824843913316727]
+2025-12-24 14:42:14,658 - Experiment - INFO - [Scheduler] epoch 88 lr:0.0001
+2025-12-24 14:42:44,129 - Experiment - INFO - epoch 89 train_loss:12.96017042605463
+2025-12-24 14:42:53,078 - Experiment - INFO - [Validation] epoch 89 val_loss:13.541810763965954
+2025-12-24 14:43:01,808 - Experiment - INFO - [Test][prediction] epoch 89 mae:[13.278968811035156] rmse:[22.96146583557129] mape:[0.08897899091243744]
+2025-12-24 14:43:01,808 - Experiment - INFO - [Scheduler] epoch 89 lr:0.0001
+2025-12-24 14:43:30,977 - Experiment - INFO - epoch 90 train_loss:12.959020688862143
+2025-12-24 14:43:39,716 - Experiment - INFO - [Validation] epoch 90 val_loss:13.524306713451038
+2025-12-24 14:43:48,404 - Experiment - INFO - [Test][prediction] epoch 90 mae:[13.28457260131836] rmse:[22.98485565185547] mape:[0.08844815194606781]
+2025-12-24 14:43:48,404 - Experiment - INFO - [Scheduler] epoch 90 lr:0.0001
+2025-12-24 14:44:17,739 - Experiment - INFO - epoch 91 train_loss:12.954240130807111
+2025-12-24 14:44:26,633 - Experiment - INFO - [Validation] epoch 91 val_loss:13.525010507757013
+2025-12-24 14:44:35,403 - Experiment - INFO - [Test][prediction] epoch 91 mae:[13.270034790039062] rmse:[22.96940040588379] mape:[0.08861291408538818]
+2025-12-24 14:44:35,403 - Experiment - INFO - [Scheduler] epoch 91 lr:0.0001
+2025-12-24 14:45:04,515 - Experiment - INFO - epoch 92 train_loss:12.94835156880453
+2025-12-24 14:45:13,268 - Experiment - INFO - [Validation] epoch 92 val_loss:13.531125224720348
+2025-12-24 14:45:21,999 - Experiment - INFO - [Test][prediction] epoch 92 mae:[13.265803337097168] rmse:[22.985107421875] mape:[0.08843426406383514]
+2025-12-24 14:45:21,999 - Experiment - INFO - [Scheduler] epoch 92 lr:0.0001
+2025-12-24 14:45:50,988 - Experiment - INFO - epoch 93 train_loss:12.944725305020452
+2025-12-24 14:45:59,928 - Experiment - INFO - [Validation] epoch 93 val_loss:13.537543244795366
+2025-12-24 14:46:08,602 - Experiment - INFO - [Test][prediction] epoch 93 mae:[13.276448249816895] rmse:[22.985719680786133] mape:[0.08837178349494934]
+2025-12-24 14:46:08,602 - Experiment - INFO - [Scheduler] epoch 93 lr:0.0001
+2025-12-24 14:46:38,002 - Experiment - INFO - epoch 94 train_loss:12.939628966554196
+2025-12-24 14:46:46,985 - Experiment - INFO - [Validation] epoch 94 val_loss:13.562808609008789
+2025-12-24 14:46:55,663 - Experiment - INFO - [Test][prediction] epoch 94 mae:[13.287338256835938] rmse:[22.997262954711914] mape:[0.08872314542531967]
+2025-12-24 14:46:55,664 - Experiment - INFO - [Scheduler] epoch 94 lr:0.0001
+2025-12-24 14:47:25,131 - Experiment - INFO - epoch 95 train_loss:12.935187545365203
+2025-12-24 14:47:34,025 - Experiment - INFO - [Validation] epoch 95 val_loss:13.559527483853428
+2025-12-24 14:47:42,785 - Experiment - INFO - [Test][prediction] epoch 95 mae:[13.28341007232666] rmse:[22.99405288696289] mape:[0.08938726782798767]
+2025-12-24 14:47:42,785 - Experiment - INFO - [Scheduler] epoch 95 lr:0.0001
+2025-12-24 14:48:11,984 - Experiment - INFO - epoch 96 train_loss:12.93077033722472
+2025-12-24 14:48:21,027 - Experiment - INFO - [Validation] epoch 96 val_loss:13.537861165133389
+2025-12-24 14:48:29,834 - Experiment - INFO - [Test][prediction] epoch 96 mae:[13.26530933380127] rmse:[22.97602653503418] mape:[0.08948473632335663]
+2025-12-24 14:48:29,834 - Experiment - INFO - [Scheduler] epoch 96 lr:0.0001
+2025-12-24 14:48:59,261 - Experiment - INFO - epoch 97 train_loss:12.923020191535265
+2025-12-24 14:49:08,270 - Experiment - INFO - [Validation] epoch 97 val_loss:13.545082421736284
+2025-12-24 14:49:17,139 - Experiment - INFO - [Test][prediction] epoch 97 mae:[13.28266716003418] rmse:[22.995502471923828] mape:[0.08892684429883957]
+2025-12-24 14:49:17,140 - Experiment - INFO - [Scheduler] epoch 97 lr:0.0001
+2025-12-24 14:49:46,956 - Experiment - INFO - epoch 98 train_loss:12.920367583543241
+2025-12-24 14:49:55,893 - Experiment - INFO - [Validation] epoch 98 val_loss:13.52897805300626
+2025-12-24 14:50:04,681 - Experiment - INFO - [Test][prediction] epoch 98 mae:[13.265288352966309] rmse:[22.993032455444336] mape:[0.08847034722566605]
+2025-12-24 14:50:04,681 - Experiment - INFO - [Scheduler] epoch 98 lr:0.0001
+2025-12-24 14:50:34,067 - Experiment - INFO - epoch 99 train_loss:12.916460339894552
+2025-12-24 14:50:42,913 - Experiment - INFO - [Validation] epoch 99 val_loss:13.536065517772327
+2025-12-24 14:50:51,735 - Experiment - INFO - [Test][prediction] epoch 99 mae:[13.268075942993164] rmse:[22.986284255981445] mape:[0.08855714648962021]
+2025-12-24 14:50:51,736 - Experiment - INFO - [Scheduler] epoch 99 lr:0.0001
+2025-12-24 14:51:20,931 - Experiment - INFO - epoch 100 train_loss:12.916490491992699
+2025-12-24 14:51:29,890 - Experiment - INFO - [Validation] epoch 100 val_loss:13.52131638960405
+2025-12-24 14:51:38,791 - Experiment - INFO - [Test][prediction] epoch 100 mae:[13.250898361206055] rmse:[22.96514320373535] mape:[0.08827697485685349]
+2025-12-24 14:51:38,791 - Experiment - INFO - [Scheduler] epoch 100 lr:0.0001
+2025-12-24 14:52:08,296 - Experiment - INFO - epoch 101 train_loss:12.9128548170992
+2025-12-24 14:52:17,230 - Experiment - INFO - [Validation] epoch 101 val_loss:13.530743911049584
+2025-12-24 14:52:26,004 - Experiment - INFO - [Test][prediction] epoch 101 mae:[13.259453773498535] rmse:[22.96048927307129] mape:[0.08834075927734375]
+2025-12-24 14:52:26,005 - Experiment - INFO - [Scheduler] epoch 101 lr:0.0001
+2025-12-24 14:52:55,649 - Experiment - INFO - epoch 102 train_loss:12.909018590778647
+2025-12-24 14:53:04,699 - Experiment - INFO - [Validation] epoch 102 val_loss:13.513000522960317
+2025-12-24 14:53:13,482 - Experiment - INFO - [Test][prediction] epoch 102 mae:[13.254369735717773] rmse:[22.936439514160156] mape:[0.08837481588125229]
+2025-12-24 14:53:13,482 - Experiment - INFO - [Scheduler] epoch 102 lr:0.0001
+2025-12-24 14:53:43,218 - Experiment - INFO - epoch 103 train_loss:12.90242854135479
+2025-12-24 14:53:52,251 - Experiment - INFO - [Validation] epoch 103 val_loss:13.514958641745828
+2025-12-24 14:54:00,933 - Experiment - INFO - [Test][prediction] epoch 103 mae:[13.258272171020508] rmse:[22.9810848236084] mape:[0.08816371113061905]
+2025-12-24 14:54:00,934 - Experiment - INFO - [Scheduler] epoch 103 lr:0.0001
+2025-12-24 14:54:30,458 - Experiment - INFO - epoch 104 train_loss:12.895079738365675
+2025-12-24 14:54:39,329 - Experiment - INFO - [Validation] epoch 104 val_loss:13.531760683926668
+2025-12-24 14:54:47,998 - Experiment - INFO - [Test][prediction] epoch 104 mae:[13.25681209564209] rmse:[22.961151123046875] mape:[0.08886764943599701]
+2025-12-24 14:54:47,998 - Experiment - INFO - [Scheduler] epoch 104 lr:0.0001
+2025-12-24 14:55:17,367 - Experiment - INFO - epoch 105 train_loss:12.891327532465587
+2025-12-24 14:55:26,464 - Experiment - INFO - [Validation] epoch 105 val_loss:13.537703947587447
+2025-12-24 14:55:35,436 - Experiment - INFO - [Test][prediction] epoch 105 mae:[13.275681495666504] rmse:[23.018123626708984] mape:[0.08832022547721863]
+2025-12-24 14:55:35,436 - Experiment - INFO - [Scheduler] epoch 105 lr:0.0001
+2025-12-24 14:56:04,949 - Experiment - INFO - epoch 106 train_loss:12.888215830226144
+2025-12-24 14:56:13,809 - Experiment - INFO - [Validation] epoch 106 val_loss:13.55936600078236
+2025-12-24 14:56:22,626 - Experiment - INFO - [Test][prediction] epoch 106 mae:[13.276597023010254] rmse:[23.00430679321289] mape:[0.08866570144891739]
+2025-12-24 14:56:22,626 - Experiment - INFO - [Scheduler] epoch 106 lr:0.0001
+2025-12-24 14:56:51,897 - Experiment - INFO - epoch 107 train_loss:12.881304735195137
+2025-12-24 14:57:00,981 - Experiment - INFO - [Validation] epoch 107 val_loss:13.52392749786377
+2025-12-24 14:57:09,762 - Experiment - INFO - [Test][prediction] epoch 107 mae:[13.23323917388916] rmse:[22.944286346435547] mape:[0.08885306119918823]
+2025-12-24 14:57:09,762 - Experiment - INFO - [Scheduler] epoch 107 lr:0.0001
+2025-12-24 14:57:38,939 - Experiment - INFO - epoch 108 train_loss:12.876852777903665
+2025-12-24 14:57:47,686 - Experiment - INFO - [Validation] epoch 108 val_loss:13.522224322232333
+2025-12-24 14:57:56,416 - Experiment - INFO - [Test][prediction] epoch 108 mae:[13.252315521240234] rmse:[22.961204528808594] mape:[0.08884640783071518]
+2025-12-24 14:57:56,417 - Experiment - INFO - [Scheduler] epoch 108 lr:0.0001
+2025-12-24 14:58:25,962 - Experiment - INFO - epoch 109 train_loss:12.87147665309335
+2025-12-24 14:58:34,824 - Experiment - INFO - [Validation] epoch 109 val_loss:13.52250432101163
+2025-12-24 14:58:43,579 - Experiment - INFO - [Test][prediction] epoch 109 mae:[13.262955665588379] rmse:[22.989723205566406] mape:[0.08848097175359726]
+2025-12-24 14:58:43,580 - Experiment - INFO - [Scheduler] epoch 109 lr:0.0001
+2025-12-24 14:59:12,757 - Experiment - INFO - epoch 110 train_loss:12.868159305549668
+2025-12-24 14:59:21,736 - Experiment - INFO - [Validation] epoch 110 val_loss:13.552953702753241
+2025-12-24 14:59:30,538 - Experiment - INFO - [Test][prediction] epoch 110 mae:[13.267924308776855] rmse:[23.001720428466797] mape:[0.08877361565828323]
+2025-12-24 14:59:30,538 - Experiment - INFO - [Scheduler] epoch 110 lr:0.0001
+2025-12-24 14:59:59,929 - Experiment - INFO - epoch 111 train_loss:12.865482296058518
+2025-12-24 15:00:08,928 - Experiment - INFO - [Validation] epoch 111 val_loss:13.513211458379573
+2025-12-24 15:00:17,720 - Experiment - INFO - [Test][prediction] epoch 111 mae:[13.26261043548584] rmse:[23.01597785949707] mape:[0.0883709266781807]
+2025-12-24 15:00:17,720 - Experiment - INFO - [Scheduler] epoch 111 lr:0.0001
+2025-12-24 15:00:47,327 - Experiment - INFO - epoch 112 train_loss:12.860282835132347
+2025-12-24 15:00:56,288 - Experiment - INFO - [Validation] epoch 112 val_loss:13.483370226079767
+2025-12-24 15:01:05,108 - Experiment - INFO - [Test][prediction] epoch 112 mae:[13.2327299118042] rmse:[23.00320053100586] mape:[0.08860435336828232]
+2025-12-24 15:01:05,108 - Experiment - INFO - [Scheduler] epoch 112 lr:0.0001
+2025-12-24 15:01:34,390 - Experiment - INFO - epoch 113 train_loss:12.860014127400108
+2025-12-24 15:01:43,193 - Experiment - INFO - [Validation] epoch 113 val_loss:13.525127445567739
+2025-12-24 15:01:51,973 - Experiment - INFO - [Test][prediction] epoch 113 mae:[13.257102966308594] rmse:[23.02155876159668] mape:[0.08875005692243576]
+2025-12-24 15:01:51,973 - Experiment - INFO - [Scheduler] epoch 113 lr:0.0001
+2025-12-24 15:02:21,184 - Experiment - INFO - epoch 114 train_loss:12.852116282114725
+2025-12-24 15:02:30,230 - Experiment - INFO - [Validation] epoch 114 val_loss:13.525967372547496
+2025-12-24 15:02:38,914 - Experiment - INFO - [Test][prediction] epoch 114 mae:[13.243419647216797] rmse:[23.007516860961914] mape:[0.08896968513727188]
+2025-12-24 15:02:38,914 - Experiment - INFO - [Scheduler] epoch 114 lr:0.0001
+2025-12-24 15:03:08,036 - Experiment - INFO - epoch 115 train_loss:12.849939740346578
+2025-12-24 15:03:17,029 - Experiment - INFO - [Validation] epoch 115 val_loss:13.517806712063877
+2025-12-24 15:03:25,786 - Experiment - INFO - [Test][prediction] epoch 115 mae:[13.244260787963867] rmse:[23.00262451171875] mape:[0.08804826438426971]
+2025-12-24 15:03:25,786 - Experiment - INFO - [Scheduler] epoch 115 lr:0.0001
+2025-12-24 15:03:55,215 - Experiment - INFO - epoch 116 train_loss:12.846734623709125
+2025-12-24 15:04:04,076 - Experiment - INFO - [Validation] epoch 116 val_loss:13.50147332278165
+2025-12-24 15:04:13,375 - Experiment - INFO - [Test][prediction] epoch 116 mae:[13.243867874145508] rmse:[22.993804931640625] mape:[0.0881909653544426]
+2025-12-24 15:04:13,375 - Experiment - INFO - [Scheduler] epoch 116 lr:0.0001
+2025-12-24 15:04:42,725 - Experiment - INFO - epoch 117 train_loss:12.84464534599624
+2025-12-24 15:04:51,704 - Experiment - INFO - [Validation] epoch 117 val_loss:13.529825765436346
+2025-12-24 15:05:00,404 - Experiment - INFO - [Test][prediction] epoch 117 mae:[13.26091480255127] rmse:[23.04111099243164] mape:[0.08826585114002228]
+2025-12-24 15:05:00,404 - Experiment - INFO - [Scheduler] epoch 117 lr:0.0001
+2025-12-24 15:05:29,777 - Experiment - INFO - epoch 118 train_loss:12.837189468794953
+2025-12-24 15:05:38,577 - Experiment - INFO - [Validation] epoch 118 val_loss:13.523634719848634
+2025-12-24 15:05:47,351 - Experiment - INFO - [Test][prediction] epoch 118 mae:[13.245270729064941] rmse:[22.995227813720703] mape:[0.08800175040960312]
+2025-12-24 15:05:47,351 - Experiment - INFO - [Scheduler] epoch 118 lr:0.0001
+2025-12-24 15:06:16,938 - Experiment - INFO - epoch 119 train_loss:12.833161788072415
+2025-12-24 15:06:25,860 - Experiment - INFO - [Validation] epoch 119 val_loss:13.51616325378418
+2025-12-24 15:06:34,538 - Experiment - INFO - [Test][prediction] epoch 119 mae:[13.234801292419434] rmse:[22.97797203063965] mape:[0.08828206360340118]
+2025-12-24 15:06:34,538 - Experiment - INFO - [Scheduler] epoch 119 lr:0.0001
+2025-12-24 15:07:04,105 - Experiment - INFO - epoch 120 train_loss:12.834401775976854
+2025-12-24 15:07:13,021 - Experiment - INFO - [Validation] epoch 120 val_loss:13.554260912808505
+2025-12-24 15:07:21,782 - Experiment - INFO - [Test][prediction] epoch 120 mae:[13.267511367797852] rmse:[23.01446533203125] mape:[0.08821214735507965]
+2025-12-24 15:07:21,782 - Experiment - INFO - [Scheduler] epoch 120 lr:0.0001
+2025-12-24 15:07:51,390 - Experiment - INFO - epoch 121 train_loss:12.82651930369303
+2025-12-24 15:08:00,536 - Experiment - INFO - [Validation] epoch 121 val_loss:13.514532869512385
+2025-12-24 15:08:09,334 - Experiment - INFO - [Test][prediction] epoch 121 mae:[13.242352485656738] rmse:[22.997535705566406] mape:[0.08801286667585373]
+2025-12-24 15:08:09,335 - Experiment - INFO - [Scheduler] epoch 121 lr:0.0001
+2025-12-24 15:08:39,077 - Experiment - INFO - epoch 122 train_loss:12.821684591784448
+2025-12-24 15:08:48,076 - Experiment - INFO - [Validation] epoch 122 val_loss:13.508836035294966
+2025-12-24 15:08:56,853 - Experiment - INFO - [Test][prediction] epoch 122 mae:[13.23532772064209] rmse:[22.993986129760742] mape:[0.08863050490617752]
+2025-12-24 15:08:56,853 - Experiment - INFO - [Scheduler] epoch 122 lr:0.0001
+2025-12-24 15:09:26,323 - Experiment - INFO - epoch 123 train_loss:12.82137256325362
+2025-12-24 15:09:35,371 - Experiment - INFO - [Validation] epoch 123 val_loss:13.529266756231134
+2025-12-24 15:09:44,036 - Experiment - INFO - [Test][prediction] epoch 123 mae:[13.264493942260742] rmse:[23.03712272644043] mape:[0.08850658684968948]
+2025-12-24 15:09:44,036 - Experiment - INFO - [Scheduler] epoch 123 lr:1e-05
+2025-12-24 15:10:13,988 - Experiment - INFO - epoch 124 train_loss:12.783389982349144
+2025-12-24 15:10:22,930 - Experiment - INFO - [Validation] epoch 124 val_loss:13.480760522322221
+2025-12-24 15:10:31,726 - Experiment - INFO - [Test][prediction] epoch 124 mae:[13.216658592224121] rmse:[23.00792121887207] mape:[0.08788744360208511]
+2025-12-24 15:10:31,726 - Experiment - INFO - [Scheduler] epoch 124 lr:1e-05
+2025-12-24 15:11:01,400 - Experiment - INFO - epoch 125 train_loss:12.771051561047218
+2025-12-24 15:11:10,224 - Experiment - INFO - [Validation] epoch 125 val_loss:13.483418429981578
+2025-12-24 15:11:19,065 - Experiment - INFO - [Test][prediction] epoch 125 mae:[13.214123725891113] rmse:[23.009809494018555] mape:[0.08804500102996826]
+2025-12-24 15:11:19,065 - Experiment - INFO - [Scheduler] epoch 125 lr:1e-05
+2025-12-24 15:11:48,519 - Experiment - INFO - epoch 126 train_loss:12.77085262572694
+2025-12-24 15:11:57,572 - Experiment - INFO - [Validation] epoch 126 val_loss:13.47840936834162
+2025-12-24 15:12:06,465 - Experiment - INFO - [Test][prediction] epoch 126 mae:[13.21308422088623] rmse:[23.009674072265625] mape:[0.08782430738210678]
+2025-12-24 15:12:06,466 - Experiment - INFO - [Scheduler] epoch 126 lr:1e-05
+2025-12-24 15:12:35,933 - Experiment - INFO - epoch 127 train_loss:12.767073699814118
+2025-12-24 15:12:44,975 - Experiment - INFO - [Validation] epoch 127 val_loss:13.477612061934037
+2025-12-24 15:12:53,904 - Experiment - INFO - [Test][prediction] epoch 127 mae:[13.218542098999023] rmse:[23.0228271484375] mape:[0.08781526237726212]
+2025-12-24 15:12:53,904 - Experiment - INFO - [Scheduler] epoch 127 lr:1e-05
+2025-12-24 15:13:23,385 - Experiment - INFO - epoch 128 train_loss:12.771719738394914
+2025-12-24 15:13:32,354 - Experiment - INFO - [Validation] epoch 128 val_loss:13.479083061218262
+2025-12-24 15:13:41,197 - Experiment - INFO - [Test][prediction] epoch 128 mae:[13.222806930541992] rmse:[23.02482032775879] mape:[0.0879630520939827]
+2025-12-24 15:13:41,197 - Experiment - INFO - [Scheduler] epoch 128 lr:1e-05
+2025-12-24 15:14:10,978 - Experiment - INFO - epoch 129 train_loss:12.766432556563508
+2025-12-24 15:14:19,806 - Experiment - INFO - [Validation] epoch 129 val_loss:13.479653237082742
+2025-12-24 15:14:28,588 - Experiment - INFO - [Test][prediction] epoch 129 mae:[13.21668529510498] rmse:[23.02144432067871] mape:[0.08791825920343399]
+2025-12-24 15:14:28,588 - Experiment - INFO - [Scheduler] epoch 129 lr:1e-05
+2025-12-24 15:14:58,177 - Experiment - INFO - epoch 130 train_loss:12.766156453572348
+2025-12-24 15:15:07,319 - Experiment - INFO - [Validation] epoch 130 val_loss:13.483193016052246
+2025-12-24 15:15:16,102 - Experiment - INFO - [Test][prediction] epoch 130 mae:[13.22048568725586] rmse:[23.021343231201172] mape:[0.0880395844578743]
+2025-12-24 15:15:16,102 - Experiment - INFO - [Scheduler] epoch 130 lr:1e-05
+2025-12-24 15:15:46,224 - Experiment - INFO - epoch 131 train_loss:12.76446150020211
+2025-12-24 15:15:55,351 - Experiment - INFO - [Validation] epoch 131 val_loss:13.47954502105713
+2025-12-24 15:16:04,066 - Experiment - INFO - [Test][prediction] epoch 131 mae:[13.212183952331543] rmse:[23.006969451904297] mape:[0.08795978128910065]
+2025-12-24 15:16:04,066 - Experiment - INFO - [Scheduler] epoch 131 lr:1e-05
+2025-12-24 15:16:33,593 - Experiment - INFO - epoch 132 train_loss:12.764397621154785
+2025-12-24 15:16:42,700 - Experiment - INFO - [Validation] epoch 132 val_loss:13.482868073203347
+2025-12-24 15:16:51,596 - Experiment - INFO - [Test][prediction] epoch 132 mae:[13.211684226989746] rmse:[23.0125675201416] mape:[0.08798286318778992]
+2025-12-24 15:16:51,596 - Experiment - INFO - [Scheduler] epoch 132 lr:1e-05
+2025-12-24 15:17:20,956 - Experiment - INFO - epoch 133 train_loss:12.764087494261965
+2025-12-24 15:17:29,906 - Experiment - INFO - [Validation] epoch 133 val_loss:13.493273787064986
+2025-12-24 15:17:38,633 - Experiment - INFO - [Test][prediction] epoch 133 mae:[13.215965270996094] rmse:[23.009592056274414] mape:[0.08803635090589523]
+2025-12-24 15:17:38,634 - Experiment - INFO - [Scheduler] epoch 133 lr:1e-05
+2025-12-24 15:18:08,396 - Experiment - INFO - epoch 134 train_loss:12.760462309785945
+2025-12-24 15:18:17,313 - Experiment - INFO - [Validation] epoch 134 val_loss:13.482529640197754
+2025-12-24 15:18:25,951 - Experiment - INFO - [Test][prediction] epoch 134 mae:[13.212623596191406] rmse:[23.00391960144043] mape:[0.08794079720973969]
+2025-12-24 15:18:25,951 - Experiment - INFO - [Scheduler] epoch 134 lr:1e-05
+2025-12-24 15:18:55,326 - Experiment - INFO - epoch 135 train_loss:12.762079427342215
+2025-12-24 15:19:04,347 - Experiment - INFO - [Validation] epoch 135 val_loss:13.482362365722656
+2025-12-24 15:19:13,054 - Experiment - INFO - [Test][prediction] epoch 135 mae:[13.20755386352539] rmse:[23.00380516052246] mape:[0.08780974894762039]
+2025-12-24 15:19:13,054 - Experiment - INFO - [Scheduler] epoch 135 lr:1e-05
+2025-12-24 15:19:42,469 - Experiment - INFO - epoch 136 train_loss:12.76090065162339
+2025-12-24 15:19:51,394 - Experiment - INFO - [Validation] epoch 136 val_loss:13.481441688537597
+2025-12-24 15:20:00,173 - Experiment - INFO - [Test][prediction] epoch 136 mae:[13.210418701171875] rmse:[23.009428024291992] mape:[0.08785612136125565]
+2025-12-24 15:20:00,174 - Experiment - INFO - [Scheduler] epoch 136 lr:1e-05
+2025-12-24 15:20:29,779 - Experiment - INFO - epoch 137 train_loss:12.760339234403508
+2025-12-24 15:20:38,766 - Experiment - INFO - [Validation] epoch 137 val_loss:13.47134219082919
+2025-12-24 15:20:47,630 - Experiment - INFO - [Test][prediction] epoch 137 mae:[13.206851959228516] rmse:[23.006059646606445] mape:[0.08780736476182938]
+2025-12-24 15:20:47,631 - Experiment - INFO - [Scheduler] epoch 137 lr:1e-05
+2025-12-24 15:21:17,184 - Experiment - INFO - epoch 138 train_loss:12.760188416806523
+2025-12-24 15:21:26,120 - Experiment - INFO - [Validation] epoch 138 val_loss:13.484583403847434
+2025-12-24 15:21:34,940 - Experiment - INFO - [Test][prediction] epoch 138 mae:[13.21995735168457] rmse:[23.016536712646484] mape:[0.08798651397228241]
+2025-12-24 15:21:34,940 - Experiment - INFO - [Scheduler] epoch 138 lr:1e-05
+2025-12-24 15:22:04,722 - Experiment - INFO - epoch 139 train_loss:12.76122763056955
+2025-12-24 15:22:13,541 - Experiment - INFO - [Validation] epoch 139 val_loss:13.474311256408692
+2025-12-24 15:22:22,318 - Experiment - INFO - [Test][prediction] epoch 139 mae:[13.215510368347168] rmse:[23.015562057495117] mape:[0.08794024586677551]
+2025-12-24 15:22:22,319 - Experiment - INFO - [Scheduler] epoch 139 lr:1e-05
+2025-12-24 15:22:52,047 - Experiment - INFO - epoch 140 train_loss:12.759997487782003
+2025-12-24 15:23:01,135 - Experiment - INFO - [Validation] epoch 140 val_loss:13.483709647438744
+2025-12-24 15:23:10,023 - Experiment - INFO - [Test][prediction] epoch 140 mae:[13.206424713134766] rmse:[23.004858016967773] mape:[0.08791274577379227]
+2025-12-24 15:23:10,023 - Experiment - INFO - [Scheduler] epoch 140 lr:1e-05
+2025-12-24 15:23:39,481 - Experiment - INFO - epoch 141 train_loss:12.758920366892557
+2025-12-24 15:23:48,480 - Experiment - INFO - [Validation] epoch 141 val_loss:13.487072615189986
+2025-12-24 15:23:57,291 - Experiment - INFO - [Test][prediction] epoch 141 mae:[13.212433815002441] rmse:[23.008432388305664] mape:[0.08790815621614456]
+2025-12-24 15:23:57,292 - Experiment - INFO - [Scheduler] epoch 141 lr:1e-05
+2025-12-24 15:24:26,671 - Experiment - INFO - epoch 142 train_loss:12.757268071888449
+2025-12-24 15:24:35,752 - Experiment - INFO - [Validation] epoch 142 val_loss:13.485142256996848
+2025-12-24 15:24:44,620 - Experiment - INFO - [Test][prediction] epoch 142 mae:[13.204608917236328] rmse:[23.00228500366211] mape:[0.08779308199882507]
+2025-12-24 15:24:44,620 - Experiment - INFO - [Scheduler] epoch 142 lr:1e-05
+2025-12-24 15:25:14,200 - Experiment - INFO - epoch 143 train_loss:12.759156130031197
+2025-12-24 15:25:23,160 - Experiment - INFO - [Validation] epoch 143 val_loss:13.496418484774503
+2025-12-24 15:25:32,096 - Experiment - INFO - [Test][prediction] epoch 143 mae:[13.210732460021973] rmse:[23.012845993041992] mape:[0.08790276944637299]
+2025-12-24 15:25:32,096 - Experiment - INFO - [Scheduler] epoch 143 lr:1e-05
+2025-12-24 15:26:01,568 - Experiment - INFO - epoch 144 train_loss:12.756552433539294
+2025-12-24 15:26:10,662 - Experiment - INFO - [Validation] epoch 144 val_loss:13.476532069119541
+2025-12-24 15:26:19,517 - Experiment - INFO - [Test][prediction] epoch 144 mae:[13.218622207641602] rmse:[23.027347564697266] mape:[0.08795813471078873]
+2025-12-24 15:26:19,517 - Experiment - INFO - [Scheduler] epoch 144 lr:1e-05
+2025-12-24 15:26:48,710 - Experiment - INFO - epoch 145 train_loss:12.758097694305603
+2025-12-24 15:26:57,734 - Experiment - INFO - [Validation] epoch 145 val_loss:13.472418733076616
+2025-12-24 15:27:06,394 - Experiment - INFO - [Test][prediction] epoch 145 mae:[13.208425521850586] rmse:[23.012859344482422] mape:[0.08775421231985092]
+2025-12-24 15:27:06,394 - Experiment - INFO - [Scheduler] epoch 145 lr:1e-05
+2025-12-24 15:27:35,915 - Experiment - INFO - epoch 146 train_loss:12.758536829919873
+2025-12-24 15:27:44,804 - Experiment - INFO - [Validation] epoch 146 val_loss:13.470659325339577
+2025-12-24 15:27:53,520 - Experiment - INFO - [Test][prediction] epoch 146 mae:[13.210164070129395] rmse:[23.010658264160156] mape:[0.0879044383764267]
+2025-12-24 15:27:53,520 - Experiment - INFO - [Scheduler] epoch 146 lr:1e-05
+2025-12-24 15:28:22,799 - Experiment - INFO - epoch 147 train_loss:12.755886825972688
+2025-12-24 15:28:31,735 - Experiment - INFO - [Validation] epoch 147 val_loss:13.487512588500977
+2025-12-24 15:28:40,474 - Experiment - INFO - [Test][prediction] epoch 147 mae:[13.215774536132812] rmse:[23.023597717285156] mape:[0.08794029802083969]
+2025-12-24 15:28:40,474 - Experiment - INFO - [Scheduler] epoch 147 lr:1e-05
+2025-12-24 15:29:09,956 - Experiment - INFO - epoch 148 train_loss:12.756751129013336
+2025-12-24 15:29:18,911 - Experiment - INFO - [Validation] epoch 148 val_loss:13.48109148198908
+2025-12-24 15:29:27,808 - Experiment - INFO - [Test][prediction] epoch 148 mae:[13.211114883422852] rmse:[23.01898956298828] mape:[0.08822160214185715]
+2025-12-24 15:29:27,808 - Experiment - INFO - [Scheduler] epoch 148 lr:1.0000000000000002e-06
+2025-12-24 15:29:57,467 - Experiment - INFO - epoch 149 train_loss:12.752232722893446
+2025-12-24 15:30:06,537 - Experiment - INFO - [Validation] epoch 149 val_loss:13.481098227067427
+2025-12-24 15:30:15,263 - Experiment - INFO - [Test][prediction] epoch 149 mae:[13.208442687988281] rmse:[23.016183853149414] mape:[0.0878291055560112]
+2025-12-24 15:30:15,263 - Experiment - INFO - [Scheduler] epoch 149 lr:1.0000000000000002e-06
+2025-12-24 15:30:44,487 - Experiment - INFO - epoch 150 train_loss:12.750770317580171
+2025-12-24 15:30:53,562 - Experiment - INFO - [Validation] epoch 150 val_loss:13.484195743907582
+2025-12-24 15:31:02,374 - Experiment - INFO - [Test][prediction] epoch 150 mae:[13.207178115844727] rmse:[23.012773513793945] mape:[0.08782409876585007]
+2025-12-24 15:31:02,374 - Experiment - INFO - [Scheduler] epoch 150 lr:1.0000000000000002e-06
+2025-12-24 15:31:31,896 - Experiment - INFO - epoch 151 train_loss:12.751408262880977
+2025-12-24 15:31:40,982 - Experiment - INFO - [Validation] epoch 151 val_loss:13.48293188268488
+2025-12-24 15:31:49,683 - Experiment - INFO - [Test][prediction] epoch 151 mae:[13.207770347595215] rmse:[23.013662338256836] mape:[0.0878085345029831]
+2025-12-24 15:31:49,683 - Experiment - INFO - [Scheduler] epoch 151 lr:1.0000000000000002e-06
+2025-12-24 15:32:19,228 - Experiment - INFO - epoch 152 train_loss:12.751403997044363
+2025-12-24 15:32:28,325 - Experiment - INFO - [Validation] epoch 152 val_loss:13.47400011582808
+2025-12-24 15:32:37,045 - Experiment - INFO - [Test][prediction] epoch 152 mae:[13.204854965209961] rmse:[23.010263442993164] mape:[0.08776771277189255]
+2025-12-24 15:32:37,045 - Experiment - INFO - [Scheduler] epoch 152 lr:1.0000000000000002e-06
+2025-12-24 15:33:06,404 - Experiment - INFO - epoch 153 train_loss:12.749757949463621
+2025-12-24 15:33:15,471 - Experiment - INFO - [Validation] epoch 153 val_loss:13.475931358337402
+2025-12-24 15:33:24,328 - Experiment - INFO - [Test][prediction] epoch 153 mae:[13.205016136169434] rmse:[23.00844383239746] mape:[0.08783144503831863]
+2025-12-24 15:33:24,328 - Experiment - INFO - [Scheduler] epoch 153 lr:1.0000000000000002e-06
+2025-12-24 15:33:53,855 - Experiment - INFO - epoch 154 train_loss:12.748080230758575
+2025-12-24 15:34:02,667 - Experiment - INFO - [Validation] epoch 154 val_loss:13.477211657437412
+2025-12-24 15:34:11,506 - Experiment - INFO - [Test][prediction] epoch 154 mae:[13.206989288330078] rmse:[23.01155662536621] mape:[0.08785686641931534]
+2025-12-24 15:34:11,506 - Experiment - INFO - [Scheduler] epoch 154 lr:1.0000000000000002e-06
+2025-12-24 15:34:40,915 - Experiment - INFO - epoch 155 train_loss:12.750609483547553
+2025-12-24 15:34:49,615 - Experiment - INFO - [Validation] epoch 155 val_loss:13.471410716663707
+2025-12-24 15:34:58,454 - Experiment - INFO - [Test][prediction] epoch 155 mae:[13.206583023071289] rmse:[23.009347915649414] mape:[0.08778193593025208]
+2025-12-24 15:34:58,454 - Experiment - INFO - [Scheduler] epoch 155 lr:1.0000000000000002e-06
+2025-12-24 15:35:27,909 - Experiment - INFO - epoch 156 train_loss:12.748998093747806
+2025-12-24 15:35:36,933 - Experiment - INFO - [Validation] epoch 156 val_loss:13.483174341375177
+2025-12-24 15:35:45,837 - Experiment - INFO - [Test][prediction] epoch 156 mae:[13.207688331604004] rmse:[23.011959075927734] mape:[0.08782565593719482]
+2025-12-24 15:35:45,837 - Experiment - INFO - [Scheduler] epoch 156 lr:1.0000000000000002e-06
+2025-12-24 15:36:15,162 - Experiment - INFO - epoch 157 train_loss:12.748386211737902
+2025-12-24 15:36:24,209 - Experiment - INFO - [Validation] epoch 157 val_loss:13.473602693731134
+2025-12-24 15:36:33,098 - Experiment - INFO - [Test][prediction] epoch 157 mae:[13.207158088684082] rmse:[23.01190185546875] mape:[0.08779092878103256]
+2025-12-24 15:36:33,098 - Experiment - INFO - [Scheduler] epoch 157 lr:1.0000000000000002e-06
+2025-12-24 15:37:02,603 - Experiment - INFO - epoch 158 train_loss:12.750486590905103
+2025-12-24 15:37:11,540 - Experiment - INFO - [Validation] epoch 158 val_loss:13.467234906283291
+2025-12-24 15:37:20,388 - Experiment - INFO - [Test][prediction] epoch 158 mae:[13.207776069641113] rmse:[23.012420654296875] mape:[0.08782191574573517]
+2025-12-24 15:37:20,389 - Experiment - INFO - [Scheduler] epoch 158 lr:1.0000000000000002e-06
+2025-12-24 15:37:49,538 - Experiment - INFO - epoch 159 train_loss:12.749713509382602
+2025-12-24 15:37:58,521 - Experiment - INFO - [Validation] epoch 159 val_loss:13.471856984225186
+2025-12-24 15:38:07,334 - Experiment - INFO - [Test][prediction] epoch 159 mae:[13.210399627685547] rmse:[23.015968322753906] mape:[0.08782757073640823]
+2025-12-24 15:38:07,334 - Experiment - INFO - [Scheduler] epoch 159 lr:1.0000000000000002e-06
+2025-12-24 15:38:36,907 - Experiment - INFO - epoch 160 train_loss:12.75057568807088
+2025-12-24 15:38:45,883 - Experiment - INFO - [Validation] epoch 160 val_loss:13.46925473646684
+2025-12-24 15:38:54,998 - Experiment - INFO - [Test][prediction] epoch 160 mae:[13.208681106567383] rmse:[23.013961791992188] mape:[0.0878705158829689]
+2025-12-24 15:38:54,998 - Experiment - INFO - [Scheduler] epoch 160 lr:1.0000000000000002e-06
+2025-12-24 15:39:24,394 - Experiment - INFO - epoch 161 train_loss:12.74998146331239
+2025-12-24 15:39:33,403 - Experiment - INFO - [Validation] epoch 161 val_loss:13.472841540249911
+2025-12-24 15:39:42,214 - Experiment - INFO - [Test][prediction] epoch 161 mae:[13.207171440124512] rmse:[23.012481689453125] mape:[0.08782687038183212]
+2025-12-24 15:39:42,215 - Experiment - INFO - [Scheduler] epoch 161 lr:1.0000000000000002e-06
+2025-12-24 15:40:11,498 - Experiment - INFO - epoch 162 train_loss:12.748021822489664
+2025-12-24 15:40:20,422 - Experiment - INFO - [Validation] epoch 162 val_loss:13.479596502130681
+2025-12-24 15:40:29,175 - Experiment - INFO - [Test][prediction] epoch 162 mae:[13.206852912902832] rmse:[23.01057243347168] mape:[0.08785028010606766]
+2025-12-24 15:40:29,176 - Experiment - INFO - [Scheduler] epoch 162 lr:1.0000000000000002e-06
+2025-12-24 15:40:58,649 - Experiment - INFO - epoch 163 train_loss:12.747761121053182
+2025-12-24 15:41:07,588 - Experiment - INFO - [Validation] epoch 163 val_loss:13.478437978571112
+2025-12-24 15:41:16,387 - Experiment - INFO - [Test][prediction] epoch 163 mae:[13.207536697387695] rmse:[23.01350212097168] mape:[0.08780829608440399]
+2025-12-24 15:41:16,387 - Experiment - INFO - [Scheduler] epoch 163 lr:1.0000000000000002e-06
+2025-12-24 15:41:45,956 - Experiment - INFO - epoch 164 train_loss:12.749452254015528
+2025-12-24 15:41:54,926 - Experiment - INFO - [Validation] epoch 164 val_loss:13.478222430836071
+2025-12-24 15:42:03,606 - Experiment - INFO - [Test][prediction] epoch 164 mae:[13.207067489624023] rmse:[23.012210845947266] mape:[0.08790858089923859]
+2025-12-24 15:42:03,606 - Experiment - INFO - [Scheduler] epoch 164 lr:1.0000000000000002e-06
+2025-12-24 15:42:33,056 - Experiment - INFO - epoch 165 train_loss:12.746425977010214
+2025-12-24 15:42:42,020 - Experiment - INFO - [Validation] epoch 165 val_loss:13.483508786288175
+2025-12-24 15:42:50,972 - Experiment - INFO - [Test][prediction] epoch 165 mae:[13.207622528076172] rmse:[23.01243782043457] mape:[0.08783551305532455]
+2025-12-24 15:42:50,972 - Experiment - INFO - [Scheduler] epoch 165 lr:1.0000000000000002e-06
+2025-12-24 15:43:20,532 - Experiment - INFO - epoch 166 train_loss:12.748796217455835
+2025-12-24 15:43:29,382 - Experiment - INFO - [Validation] epoch 166 val_loss:13.476530040394175
+2025-12-24 15:43:38,274 - Experiment - INFO - [Test][prediction] epoch 166 mae:[13.207595825195312] rmse:[23.01469612121582] mape:[0.08781731128692627]
+2025-12-24 15:43:38,274 - Experiment - INFO - [Scheduler] epoch 166 lr:1.0000000000000002e-06
+2025-12-24 15:44:07,574 - Experiment - INFO - epoch 167 train_loss:12.749572936646238
+2025-12-24 15:44:16,397 - Experiment - INFO - [Validation] epoch 167 val_loss:13.483726276050914
+2025-12-24 15:44:25,058 - Experiment - INFO - [Test][prediction] epoch 167 mae:[13.2080078125] rmse:[23.01284408569336] mape:[0.0878358855843544]
+2025-12-24 15:44:25,058 - Experiment - INFO - [Scheduler] epoch 167 lr:1.0000000000000002e-06
+2025-12-24 15:44:54,327 - Experiment - INFO - epoch 168 train_loss:12.74940900745506
+2025-12-24 15:45:03,379 - Experiment - INFO - [Validation] epoch 168 val_loss:13.491519303755327
+2025-12-24 15:45:12,152 - Experiment - INFO - [Test][prediction] epoch 168 mae:[13.207147598266602] rmse:[23.010831832885742] mape:[0.08787551522254944]
+2025-12-24 15:45:12,152 - Experiment - INFO - [Scheduler] epoch 168 lr:1.0000000000000002e-06
+2025-12-24 15:45:41,145 - Experiment - INFO - epoch 169 train_loss:12.750649714898206
+2025-12-24 15:45:48,786 - Experiment - INFO - [Validation] epoch 169 val_loss:13.476885864951393
+2025-12-24 15:45:56,354 - Experiment - INFO - [Test][prediction] epoch 169 mae:[13.207348823547363] rmse:[23.00965118408203] mape:[0.08780313283205032]
+2025-12-24 15:45:56,354 - Experiment - INFO - [Scheduler] epoch 169 lr:1.0000000000000002e-06
+2025-12-24 15:46:20,901 - Experiment - INFO - epoch 170 train_loss:12.749827402080605
+2025-12-24 15:46:28,554 - Experiment - INFO - [Validation] epoch 170 val_loss:13.474156188964844
+2025-12-24 15:46:36,127 - Experiment - INFO - [Test][prediction] epoch 170 mae:[13.207508087158203] rmse:[23.009809494018555] mape:[0.08785877376794815]
+2025-12-24 15:46:36,128 - Experiment - INFO - [Scheduler] epoch 170 lr:1.0000000000000002e-06
+2025-12-24 15:47:00,681 - Experiment - INFO - epoch 171 train_loss:12.750274532569383
+2025-12-24 15:47:08,318 - Experiment - INFO - [Validation] epoch 171 val_loss:13.474086952209472
+2025-12-24 15:47:15,897 - Experiment - INFO - [Test][prediction] epoch 171 mae:[13.205389022827148] rmse:[23.00768280029297] mape:[0.08786279708147049]
+2025-12-24 15:47:15,897 - Experiment - INFO - [Scheduler] epoch 171 lr:1.0000000000000002e-06
+2025-12-24 15:47:40,410 - Experiment - INFO - epoch 172 train_loss:12.747049879885006
+2025-12-24 15:47:48,072 - Experiment - INFO - [Validation] epoch 172 val_loss:13.480541558699175
+2025-12-24 15:47:55,664 - Experiment - INFO - [Test][prediction] epoch 172 mae:[13.20775032043457] rmse:[23.011436462402344] mape:[0.08784212172031403]
+2025-12-24 15:47:55,664 - Experiment - INFO - [Scheduler] epoch 172 lr:1.0000000000000002e-06
+2025-12-24 15:48:20,189 - Experiment - INFO - epoch 173 train_loss:12.748577591901768
+2025-12-24 15:48:27,842 - Experiment - INFO - [Validation] epoch 173 val_loss:13.483816961808639
+2025-12-24 15:48:35,436 - Experiment - INFO - [Test][prediction] epoch 173 mae:[13.208136558532715] rmse:[23.011720657348633] mape:[0.08785698562860489]
+2025-12-24 15:48:35,437 - Experiment - INFO - [Scheduler] epoch 173 lr:1.0000000000000002e-06
+2025-12-24 15:49:00,001 - Experiment - INFO - epoch 174 train_loss:12.750111071649426
+2025-12-24 15:49:07,652 - Experiment - INFO - [Validation] epoch 174 val_loss:13.482125767794523
+2025-12-24 15:49:15,249 - Experiment - INFO - [Test][prediction] epoch 174 mae:[13.206145286560059] rmse:[23.010852813720703] mape:[0.08779722452163696]
+2025-12-24 15:49:15,249 - Experiment - INFO - [Scheduler] epoch 174 lr:1.0000000000000002e-06
+2025-12-24 15:49:39,808 - Experiment - INFO - epoch 175 train_loss:12.748208382886327
+2025-12-24 15:49:47,600 - Experiment - INFO - [Validation] epoch 175 val_loss:13.485790113969284
+2025-12-24 15:49:55,186 - Experiment - INFO - [Test][prediction] epoch 175 mae:[13.20595645904541] rmse:[23.008878707885742] mape:[0.08781278133392334]
+2025-12-24 15:49:55,186 - Experiment - INFO - [Scheduler] epoch 175 lr:1.0000000000000002e-06
+2025-12-24 15:50:19,727 - Experiment - INFO - epoch 176 train_loss:12.750366153831253
+2025-12-24 15:50:27,492 - Experiment - INFO - [Validation] epoch 176 val_loss:13.477126988497647
+2025-12-24 15:50:35,210 - Experiment - INFO - [Test][prediction] epoch 176 mae:[13.207107543945312] rmse:[23.01024055480957] mape:[0.08784811943769455]
+2025-12-24 15:50:35,210 - Experiment - INFO - [Scheduler] epoch 176 lr:1.0000000000000002e-06
+2025-12-24 15:50:59,764 - Experiment - INFO - epoch 177 train_loss:12.749961601759859
+2025-12-24 15:51:07,432 - Experiment - INFO - [Validation] epoch 177 val_loss:13.471753189780495
+2025-12-24 15:51:15,012 - Experiment - INFO - [Test][prediction] epoch 177 mae:[13.206157684326172] rmse:[23.010162353515625] mape:[0.08776884526014328]
+2025-12-24 15:51:15,012 - Experiment - INFO - [Scheduler] epoch 177 lr:1.0000000000000002e-06
+2025-12-24 15:51:39,526 - Experiment - INFO - epoch 178 train_loss:12.749146729886174
+2025-12-24 15:51:47,175 - Experiment - INFO - [Validation] epoch 178 val_loss:13.481641318581321
+2025-12-24 15:51:54,760 - Experiment - INFO - [Test][prediction] epoch 178 mae:[13.207236289978027] rmse:[23.012325286865234] mape:[0.08781512081623077]
+2025-12-24 15:51:54,760 - Experiment - INFO - [Scheduler] epoch 178 lr:1.0000000000000002e-06
+2025-12-24 15:51:54,760 - Experiment - INFO - early stop
+2025-12-24 15:52:02,341 - Experiment - INFO - [Test][prediction] best model mae:[13.207776069641113] rmse:[23.012420654296875] mape:[0.08782191574573517]
